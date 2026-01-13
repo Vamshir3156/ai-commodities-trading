@@ -1,0 +1,5 @@
+[project]
+name = "ai-commodities-trading"
+version = "0.1.0"
+description = "ML/NLP pipelines + Streamlit dashboard for commodity price signals."
+requires-python = ">=3.10"
